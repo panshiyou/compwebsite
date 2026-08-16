@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  color: #333;
+}
+a { text-decoration: none; color: inherit; }
+.container { max-width: 1200px; margin: 0 auto; }
+
+/* 首页轮播：高度按图片比例自适应（2550×1644 ≈ 65vh 或 65vw） */
+.home-banner {
+  height: 70vh !important;
+  max-height: 800px;
+}
+.home-banner .el-carousel__container {
+  height: 100% !important;
+}
+.home-banner .el-carousel__item {
+  height: 100% !important;
+}
